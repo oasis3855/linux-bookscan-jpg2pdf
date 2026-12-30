@@ -1,4 +1,4 @@
-## デスクトップ全画面表示した書籍を  左右キーで自動ページ送りして連続キャプチャ<br/>Desktop image sequence capture with auto key push (Linux shell script) <!-- omit in toc -->
+## デスクトップ全画面表示した書籍を  左右キーで自動ページ送りして連続キャプチャ<br/>Desktop image sequence capture with auto key push (Python / Linux shell script) <!-- omit in toc -->
 
 ---
 [Home](https://oasis3855.github.io/webpage/) > [Software](https://oasis3855.github.io/webpage/software/index.html) > [Software Download](https://oasis3855.github.io/webpage/software/software-download.html) > [linux-bookscan-jpg2pdf](../README.md) > ***capture-desktopimage*** (this page)
@@ -6,7 +6,7 @@
 <br />
 <br />
 
-Last Updated : Oct. 2019
+Last Updated : Dec. 2026
 
 - [ソフトウエアのダウンロード](#ソフトウエアのダウンロード)
   - [機能の概要](#機能の概要)
@@ -21,6 +21,8 @@ Last Updated : Oct. 2019
 ## ソフトウエアのダウンロード
 
 - ![download icon](../readme_pics/soft-ico-download-darkmode.gif)   [このGitHubリポジトリを参照する](../capture-desktopimage/) 
+
+Python版とBashシェルスクリプト版は同一機能であるので、どちらのスクリプトを用いてもよい。
 
 ###  機能の概要
 Linuxデスクトップに全画面表示し、キーボードの左右矢印キーでページ送りするタイプの書籍やカタログなどの画像を連続キャプチャし、jpeg画像に保存する自動化スクリプトです。 
@@ -44,7 +46,9 @@ Linuxデスクトップに全画面表示し、キーボードの左右矢印キ
 5. キャプチャ開始（カレントディレクトリに連番ファイル名のjpg画像が保存される）
 
 
-### 実画面の解像度以上でキャプチャしたい場合 
+### 実画面の解像度以上でキャプチャしたい場合
+
+※ この方法はX11セッションでのみ有効（Waylandセッションでは不可）
 
 解像度1920x1080のモニタで表示している場合、次のコマンドでLinuxの画面解像度を一時的に引き上げられる。（モニタ名称をHDMIとしているが、これは xrandr を引数なしで実行すれば調べられる）
 
@@ -69,6 +73,7 @@ Linuxデスクトップに全画面表示し、キーボードの左右矢印キ
 
 ### バージョン履歴
 - Version 1.0 (2019/10/13)
+- Version 2.0 (2026/12/29, 2026/12/30) Python版追加、Wayland/X11双方に対応
 
 ### ライセンス
 
